@@ -1,0 +1,15 @@
+
+server:
+  port: 8081
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/demotest
+    username: postgres
+    password: ${DB_PASSWORD:Cavadov15.}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+security:
+  jwt:
+    secret: 0QYMDzyJ6iCstBLtZubJxJHcVoFYJT/FHdAcHvBKvAE=
+    expiration-minutes: 30
